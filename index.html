@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>Ayudemos a Thor a operarse de su escoliosis congénita</title>
+<meta name="description" content="Matilde tiene 7 años y vive con Síndrome de Rett. Necesita una cirugía de columna urgente para tratar su escoliosis. Cada aportación cuenta.">
+
+<!-- Open Graph: mejora cómo se ve el enlace al compartirlo por WhatsApp, etc. -->
+<meta property="og:title" content="Ayudemos a Thor a operarse de su escoliosis">
+<meta property="og:description" content="Thor tiene 7 años y vive con Síndrome de Rett. Necesita una cirugía de columna urgente. Cada aportación cuenta.">
+<meta property="og:image" content="img/foto-1.png">
+<meta property="og:type" content="website">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥑</text></svg>">
+<link rel="stylesheet" href="css/style.css?v=6">
+</head>
+<body>
+
+<div class="wrap">
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <button class="icon-btn" aria-label="Buscar">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    </button>
+    <button class="icon-btn" aria-label="Menú">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </header>
+
+  <!-- ============ HERO / CARRUSEL ============ -->
+  <!--
+    EDITAR AQUÍ: sustituye img/foto-1.jpg, foto-2.jpg, foto-3.jpg por las fotos reales
+    de tu familiar. Puedes añadir o quitar <div class="hero-slide"> según el número de fotos.
+  -->
+  <section class="hero" id="hero">
+    <div class="hero-track" id="heroTrack">
+      <div class="hero-slide"><img src="img/foto-1.png" alt="Foto de Matilde"></div>
+      <div class="hero-slide"><img src="img/foto-2.png" alt="Foto de Matilde"></div>
+      <div class="hero-slide"><img src="img/foto-3.png" alt="Foto de Matilde"></div>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <!-- EDITAR: nombre de quien organiza la vaquinha y de la persona beneficiaria -->
+    <div class="hero-author">
+      <span class="avatar-sm">T</span>
+      <span>Dirigido por los Papás de Thor❤️</span>
+    </div>
+
+    <!-- EDITAR: título principal -->
+    <h1 class="hero-title">Ayudemos a Thor a operarse de su escoliosis congénita</h1>
+
+    <div class="hero-dots" id="heroDots"></div>
+  </section>
+
+  <!-- ============ PROGRESO + BOTONES (arriba) ============ -->
+  <section class="progress-block">
+    <svg class="donut" viewBox="0 0 44 44">
+      <circle class="donut-track" cx="22" cy="22" r="18"></circle>
+      <circle class="donut-value" id="donutValue" cx="22" cy="22" r="18" stroke-dasharray="0 999"></circle>
+      <text x="22" y="23" class="donut-label" id="donutLabel">0%</text>
+    </svg>
+    <div class="progress-info">
+      <div><span class="raised" id="raisedAmount">€4.952</span> <span class="goal">recaudados de €15 mil</span></div>
+      <div class="donors">Sé parte de quienes ya están ayudando a Thor
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="9 18 15 12 9 6"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="btn-row">
+    <a href="donar.html" class="btn btn-donate">Donar</a>
+    <button class="btn btn-share" id="shareBtnTop">Compartir</button>
+  </div>
+
+  <!-- ============ HISTORIA ============ -->
+  <!--
+    EDITAR AQUÍ: sustituye todo el texto de esta sección por la historia real de tu familiar.
+    Mantén los párrafos cortos, en primera persona, tal como en el ejemplo.
+  -->
+<section class="section story">
+  <h2>Soy la mamá de Thor</h2>
+  <p>Thor tiene 2 años y nació con escoliosis congénita, una enfermedad rara que afecta su columna desde el primer día de vida. A pesar de su energía y alegría, su cuerpo ha ido mostrando las consecuencias de esta condición, limitando su movilidad y su calidad de vida.</p>
+  <p>A pesar de todo, Thor no deja de ser un perro feliz, lleno de amor y ganas de vivir. Y yo, como su mamá, hago todo lo posible para darle el mejor cuidado, terapias y oportunidades para que pueda tener un futuro digno y sin dolor.</p>
+  <p>Pero hoy nos enfrentamos a la batalla más importante de todas.</p>
+  <p>La escoliosis de Thor ha avanzado y está afectando gravemente su columna, su respiración y su capacidad para moverse con normalidad. Los veterinarios nos han dicho que sin una intervención quirúrgica, su salud seguirá deteriorándose.</p>
+  <p>La solución es una cirugía de columna compleja y urgente, que puede cambiar su vida por completo.</p>
+  <p>El coste de la cirugía es de <strong>€15.000 </strong>, una cantidad que yo sola no puedo asumir.</p>
+  <p>Por eso hoy vengo a pedir ayuda con el corazón abierto.</p>
+  <p>Cada donativo, por pequeño que sea, nos acerca un poco más a los <strong>€15.000</strong>. Y si no puedes colaborar económicamente, compartir esta campaña también es una forma enorme de ayudarnos. ❤️</p>
+  <p>Thor ya nos ha demostrado que no hace falta tener una columna perfecta para correr. Él corre con su mirada, con su cola y con cada lametón que me da cada mañana.</p>
+  <p>Ayúdame a conseguir la cirugía de Thor.<br>Ayúdame a darle una columna fuerte, sin dolor y la oportunidad de seguir saltando y jugando.</p>
+  <p>Por él. Por mi mejor amigo. ❤️</p>
+  <p>Cada ayuda cuenta. Cada difusión cuenta. Cada gesto puede marcar la diferencia.</p>
+  <p class="signature">Gracias, de todo corazón, por acompañarme en esta lucha. ❤️</p>
+</section>
+
+<div class="hashtags">
+  <span>#JuntosPorThor</span>
+  <span>#AyudaAThor</span>
+  <span>#Thor</span>
+  <span>#EscoliosisCongénita</span>
+  <span>#EnfermedadRara</span>
+  <span>#JuntosSomosMásFuertes</span>
+</div>
+  </section>
+
+  <!-- ============ DONACIONES ============ -->
+  <!--
+    EDITAR AQUÍ: sustituye "Nombre de ejemplo" por los nombres reales de quienes ya
+    han donado (y el importe/tiempo de cada uno). Añade o quita filas <div class="donation-row">
+    según haga falta (usa class="donation-row extra" para las que solo se ven al pulsar
+    "Ver más"), y actualiza el número dentro de <span class="badge-count"> para que
+    coincida con el total real de donaciones.
+  -->
+  <section class="section">
+    <div class="donations-head">
+      <h2>Donaciones <span class="badge-count" id="donationsCount">988</span></h2>
+    </div>
+    <div class="recent-tag">
+      <span class="recent-tag-icon">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+      </span>
+      Donaciones recientes
+    </div>
+
+
+<div id="donationsList">
+  <div class="donation-row">
+    <span class="avatar-sm">L</span>
+    <div>
+      <div class="name">Lucía García</div>
+      <div class="meta">€25 · Hace un momento</div>
+    </div>
+  </div>
+  <div class="donation-row">
+    <span class="avatar-sm">C</span>
+    <div>
+      <div class="name">Carlos Martínez</div>
+      <div class="meta">€10 · Hace 4 minutos</div>
+    </div>
+  </div>
+  <div class="donation-row">
+    <span class="avatar-sm">M</span>
+    <div>
+      <div class="name">María Fernández</div>
+      <div class="meta">€50 · Hace 12 minutos</div>
+    </div>
+  </div>
+  <div class="donation-row">
+    <span class="avatar-sm">D</span>
+    <div>
+      <div class="name">Diego Sánchez</div>
+      <div class="meta">€20 · Hace 25 minutos</div>
+    </div>
+  </div>
+  <div class="donation-row">
+    <span class="avatar-sm">A</span>
+    <div>
+      <div class="name">Ana López</div>
+      <div class="meta">€100 · Hace 1 hora</div>
+    </div>
+  </div>
+  <div class="donation-row extra">
+    <span class="avatar-sm">J</span>
+    <div>
+      <div class="name">Javier Rodríguez</div>
+      <div class="meta">€15 · Hace 2 horas</div>
+    </div>
+  </div>
+  <div class="donation-row extra">
+    <span class="avatar-sm">S</span>
+    <div>
+      <div class="name">Sofía González</div>
+      <div class="meta">€5 · Hace 3 horas</div>
+    </div>
+  </div>
+  <div class="donation-row extra">
+    <span class="avatar-sm">P</span>
+    <div>
+      <div class="name">Pablo Navarro</div>
+      <div class="meta">€30 · Hace 5 horas</div>
+    </div>
+  </div>
+  <div class="donation-row extra">
+    <span class="avatar-sm">E</span>
+    <div>
+      <div class="name">Elena Torres</div>
+      <div class="meta">€10 · Hace 7 horas</div>
+    </div>
+  </div>
+  <div class="donation-row extra">
+    <span class="avatar-sm">M</span>
+    <div>
+      <div class="name">Miguel Romero</div>
+      <div class="meta">€40 · Hace 9 horas</div>
+    </div>
+  </div>
+  <script>
+  const colors = [
+    "#ef4444",
+    "#f97316",
+    "#eab308",
+    "#22c55e",
+    "#06b6d4",
+    "#3b82f6",
+    "#6366f1",
+    "#8b5cf6",
+    "#d946ef",
+    "#ec4899"
+  ];
+
+  const shuffledColors = [...colors].sort(() => Math.random() - 0.5);
+
+  document.querySelectorAll(".avatar-sm").forEach((avatar, index) => {
+    avatar.style.backgroundColor =
+      shuffledColors[index % shuffledColors.length];
+  });
+</script>
+</div>
+
+    <button class="btn btn-outline" id="verMasDonaciones" style="width:100%;margin-top:14px;">Ver más donaciones</button>
+  </section>
+
+  <!-- ============ ORGANIZADOR Y BENEFICIARIA ============ -->
+  <!-- EDITAR: nombres reales, ciudad y relación -->
+  <section class="section">
+    <h2>Organizadora y beneficiaria</h2>
+    <div class="person-row">
+      <span class="avatar-sm" style="width:40px;height:40px;font-size:15px;">T</span>
+      <div>
+        <div class="name">Tarcia Y Weudes</div>
+        <div class="role">Organizadores · [València, España]</div>
+      </div>
+    </div>
+    <div class="person-row">
+      <span class="avatar-sm" style="width:40px;height:40px;font-size:15px;background:var(--verde-oscuro);">T</span>
+      <div>
+        <div class="name">Thor</div>
+        <div class="role">Beneficiario</div>
+      </div>
+    </div>
+
+    <div class="meta-line" style="margin-top:10px;">
+      <span>Campaña activa</span>
+      <span>·</span>
+      <span>Salud</span>
+      <span class="protected-tag">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2 4 5v6c0 5 3.5 8.5 8 11 4.5-2.5 8-6 8-11V5z"/></svg>
+        Donación protegida
+      </span>
+    </div>
+  </section>
+
+ <!-- ============ CONFIANZA ============ -->
+  <section class="section trust-section">
+    <h2>Un lugar seguro y fácil para ayudar</h2>
+
+    <div class="trust-item">
+      <div class="trust-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+      </div>
+      <div>
+        <h3>Fácil</h3>
+        <p>Dona en menos de un minuto, sin registros complicados.</p>
+      </div>
+    </div>
+
+    <div class="trust-item">
+      <div class="trust-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 11-14h-7l1-6z"/></svg>
+      </div>
+      <div>
+        <h3>Directo</h3>
+        <p>Tu ayuda llega directamente a los papás de Thor.</p>
+      </div>
+    </div>
+
+    <div class="trust-item">
+      <div class="trust-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.5 8.5 8 11 4.5-2.5 8-6 8-11V5z"/></svg>
+      </div>
+      <div>
+        <h3>Confianza</h3>
+        <p>Puedes escribirnos en cualquier momento si tienes dudas.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+  Hecho con <span class="heart">♥</span> por los papás de Thor — España, 2026
+</footer>
+
+</div>
+
+<!-- ============ BARRA FIJA INFERIOR ============ -->
+<div class="sticky-bar" id="stickyBar">
+  <div class="center-max">
+    <div class="mini-progress">
+      <span><b id="stickyRaised">€9.805</b> recaudados</span>
+      <span id="stickyPercent">65%</span>
+    </div>
+    <div class="btn-row">
+      <a href="donar.html" class="btn btn-donate">Donar</a>
+      <button class="btn btn-share" id="shareBtnSticky">Compartir</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="js/main.js?v=6"></script>
+</body>
+</html>

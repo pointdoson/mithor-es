@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>Donar — Ayudemos a Thor</title>
+<meta name="description" content="Elige un importe y dona a través de Bizum o transferencia bancaria. Cada aportación acerca a Matilde a su cirugía.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥑</text></svg>">
+<link rel="stylesheet" href="css/style.css?v=6">
+</head>
+<body>
+
+<div class="wrap">
+
+  <header class="donar-header">
+    <a href="index.html" class="back-btn" aria-label="Volver">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+    </a>
+    <h1>Hacer una donación</h1>
+  </header>
+
+  <!-- Resumen de la campaña -->
+  <div class="summary-card">
+    <img src="img/foto-1.png" alt="Matilde">
+    <div style="flex:1;">
+      <div class="name">Thor</div>
+      <div class="summary-bar"><span id="summaryBar" style="width:0%"></span></div>
+      <div class="figures"><b id="summaryRaised">€9.805</b> de €15 mil recaudados</div>
+    </div>
+  </div>
+
+  <!-- ===================== PASO 1: ELEGIR IMPORTE ===================== -->
+  <div id="amountSection">
+    <h2 style="padding:0 18px;font-size:16px;font-weight:800;margin-bottom:10px;">Elige un importe</h2>
+    <div class="amount-grid" id="amountGrid">
+      <button class="amount-chip" data-amount="10">€10</button>
+      <button class="amount-chip" data-amount="25">€25</button>
+      <button class="amount-chip" data-amount="50">€50</button>
+      <button class="amount-chip" data-amount="100">€100</button>
+      <button class="amount-chip" data-amount="500">€500</button>
+      <button class="amount-chip" data-amount="1000">€1000</button>
+    </div>
+
+    <div class="other-amount-wrap">
+      <button class="amount-other-btn" id="otherAmountBtn" data-amount="custom">Otro importe</button>
+    </div>
+
+    <div class="custom-amount-wrap hidden" id="customAmountWrap">
+      <label class="label" for="customAmount">Importe personalizado (€)</label>
+      <input type="number" inputmode="decimal" min="1" step="1" placeholder="Ej: 35" class="custom-amount-input" id="customAmount">
+    </div>
+
+ <p style="padding:14px 18px 0;font-size:13.5px;color:var(--text-muted);">
+  Elige cuánto quieres donar y pulsa "Continuar" para ver cómo enviarlo. Son opciones gestionadas directamente por los papás de Thor, sin intermediarios.
+</p>
+
+    <div class="continue-btn-wrap">
+      <button class="btn btn-donate" id="continueBtn" disabled>Continuar</button>
+    </div>
+  </div>
+
+  <!-- ===================== PASO 2: CÓMO DONAR (oculto hasta elegir importe) ===================== -->
+  <div id="paymentStep" class="hidden">
+
+    <div class="payment-step-head">
+      <button class="link-btn" id="changeAmountBtn">‹ Cambiar importe</button>
+      <div class="chosen-amount">Vas a donar<b id="chosenAmountLabel">€0</b></div>
+    </div>
+
+    <!-- ===================== PASO 2A: ELEGIR MÉTODO ===================== -->
+    <div id="methodChoice">
+      <h2 style="padding:0 18px;font-size:16px;font-weight:800;margin-bottom:10px;">¿Cómo quieres donar?</h2>
+
+      <div class="method-choice-grid">
+        <button class="method-option" data-method="bizum">
+          <span class="method-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="5" y1="18" x2="19" y2="18"/></svg>
+          </span>
+          <span class="method-option-text">
+            <strong>Bizum</strong>
+            <small>La forma más rápida desde tu app del banco</small>
+          </span>
+          <svg class="method-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+
+        <button class="method-option" data-method="transfer">
+          <span class="method-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V9l7-5 7 5v12"/><path d="M9 21v-6h6v6"/></svg>
+          </span>
+          <span class="method-option-text">
+            <strong>Transferencia bancaria</strong>
+            <small>Ideal para importes más grandes</small>
+          </span>
+          <svg class="method-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- ===================== PASO 2B: BIZUM (oculto hasta elegir este método) ===================== -->
+    <div id="methodBizum" class="hidden">
+      <button class="link-btn method-back" data-back-to-method>‹ Cambiar método</button>
+
+      <!-- EDITAR: sustituye el número de teléfono por el Bizum real -->
+      <div class="method-card">
+        <div class="method-head">
+          <div class="method-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="5" y1="18" x2="19" y2="18"/></svg>
+          </div>
+          <div>
+            <h3>Bizum</h3>
+            <p>La forma más rápida desde tu app del banco</p>
+          </div>
+        </div>
+
+        <div class="copy-row">
+          <div>
+            <div class="label">Número de teléfono</div>
+            <div class="value">+34 627 393 048</div>
+          </div>
+          <button class="copy-btn" data-copy="627393048">Copiar</button>
+        </div>
+
+        <div class="concept-note">
+          <b>Importante:</b> envía <span class="concept-amount">€0</span> por Bizum e indica en el concepto <b>"Ayuda Thor"</b> para que podamos identificar tu donación.
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== PASO 2C: TRANSFERENCIA / IBAN (oculto hasta elegir este método) ===================== -->
+    <div id="methodTransfer" class="hidden">
+      <button class="link-btn method-back" data-back-to-method>‹ Cambiar método</button>
+
+      <!-- EDITAR: sustituye el IBAN y el titular por los datos bancarios reales -->
+      <div class="method-card">
+        <div class="method-head">
+          <div class="method-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V9l7-5 7 5v12"/><path d="M9 21v-6h6v6"/></svg>
+          </div>
+          <div>
+            <h3>Transferencia bancaria</h3>
+            <p>Ideal para importes más grandes</p>
+          </div>
+        </div>
+
+        <div class="copy-row">
+          <div>
+            <div class="label">IBAN</div>
+            <div class="value">BE50 9059 2671 9718</div>
+          </div>
+          <button class="copy-btn" data-copy="BE50905926719718">Copiar</button>
+        </div>
+
+        <!-- EDITAR: código BIC/SWIFT del banco (lo da tu banco, suele estar en el propio extracto o app) -->
+        <div class="copy-row" style="margin-top:8px;">
+          <div>
+            <div class="label">BIC / SWIFT</div>
+            <div class="value">TRWIBEB1XXX</div>
+          </div>
+          <button class="copy-btn" data-copy="TRWIBEB1XXX">Copiar</button>
+        </div>
+
+        <div class="copy-row" style="margin-top:8px;">
+          <div>
+            <div class="label">Titular de la cuenta</div>
+            <div class="value">Tarcia Cristina</div>
+          </div>
+          <button class="copy-btn" data-copy="Tarcia Cristina">Copiar</button>
+        </div>
+
+        <!-- EDITAR: nombre del banco — algunos bancos de fuera de Europa lo piden -->
+        <div class="copy-row" style="margin-top:8px;">
+          <div>
+            <div class="label">Banco</div>
+            <div class="value">Wise</div>
+          </div>
+          <button class="copy-btn" data-copy="Wise">Copiar</button>
+        </div>
+
+        <div class="concept-note" style="background:#eef6ff;border-color:#cfe3fb;">
+          <b>¿Transferencia desde fuera de España?</b> Si viene de la Unión Europea, Reino Unido, Suiza o Noruega (zona SEPA), con el IBAN es suficiente. Si viene de fuera de esa zona (EE. UU., Latinoamérica, Asia...), tu banco normalmente pedirá también el <b>BIC/SWIFT</b> y los datos del titular de arriba.
+        </div>
+
+        <div class="concept-note">
+          <b>Importante:</b> transfiere <span class="concept-amount">€0</span> e indica en el concepto <b>"Ayuda Thor"</b> para poder identificar tu transferencia.
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+<div class="thanks-box">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+    <h3>Gracias por tu ayuda</h3>
+    <p>Cada donación, sin importar el importe, acerca a Thor a su cirugía. Si tienes dudas, puedes contactar con los papás de Thor directamente.</p>
+  </div>
+
+  <a href="index.html" class="btn btn-outline" style="margin:18px;">Volver a la historia de Thor</a>
+
+  <footer class="site-footer">
+    Hecho con <span class="heart">♥</span> por los papás de Thor — España, 2026
+  </footer>
+
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="js/main.js?v=6"></script>
+</body>
+</html>
